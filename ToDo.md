@@ -1,4 +1,10 @@
-1) demonstrate - show off how this works and get feedback
-   a) flip to deploy from main for demo
-2) add links etc in main and dev (comming soon)
+1) add  footer copyright and social links etc in main
+      details can be found in this:
+      <!-- SOCIAL LINKS -->
+      <a class="ig" href="https://www.instagram.com/katiedoesmoney/" target="_blank">Instagram</a>
+      <a class="fb" href="https://beacons.ai/katieellen" target="_blank">Beacon</a>
+    <div class="footer">
+      © Katie Does Money • 2026
+
+2) Change index.html to 
    
